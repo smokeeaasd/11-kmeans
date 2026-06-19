@@ -1,4 +1,4 @@
-# machine_learn_0527
+# K-Means
 
 Projeto dedicado à implementação "from scratch" do algoritmo **K-means**, um dos métodos de aprendizado não supervisionado mais utilizados para agrupamento (clustering) de dados. O projeto aplica o K-means para **segmentação de clientes** com base em frequência de compras e ticket médio, percorrendo todo o fluxo desde a inicialização dos centróides até a visualização dos clusters.
 
